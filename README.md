@@ -1,4 +1,42 @@
-## Hi there 👋
+## Hi# 👋  I'm sumguy.
+
+I fix what others throw away and rip out what others install.
+
+You want to debloat your phone? I'll show you how. For free.
+You want me to do it for you? pay me.
+
+You want to de-Google your life? I'll point you to the tools.
+You rather i do it? See above.
+
+I repurpose salvage into functional shit. Satellite dishes become monitor mounts. Dryer panels become roofing. Rat traps are very useful.
+
+I run Linux Mint, LibreWolf, and Mullvad. I don't trust Ghoulgle, and neither should you. My phone has zero Google apps on it and I sleep fine.
+
+## What's here
+
+- 📱 Android debloat guides (ADB, no root needed)
+- 🔒 Linux privacy setups (Mullvad, LibreWolf, SearXNG)
+- 🔨 Salvage repurposing & DIY repair
+- 🚫 Planned obsolescence teardowns
+- 🧠 Pre-internet problem solving for a post-truth world
+
+## The deal
+
+Everything I know is free. Read it, use it, share it.
+
+My time isn't. Need it done? Need me to walk you through your specific mess?
+That's the shortcut. Shortcuts cost money.
+
+## Rules
+
+1. No tracking. No ads. No Google.
+2. If it's designed to break, I'll find out why.
+3. If it's thrown away, I'll make it work.
+4. Information is free shortcuts a little more.
+
+---
+
+⭐ If something here saved your ass, tell someone. Or don't, all good it all comes around.
 
 <!--
 **Sumguyfixes/Sumguyfixes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
