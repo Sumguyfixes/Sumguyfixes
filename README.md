@@ -1,6 +1,6 @@
-## Hi# 👋  I'm sumguy.
+I'm sumguy.
 
-I fix what others throw away and rip out what others install.
+I fix what people throw away and rip out what others install.
 
 You want to debloat your phone? I'll show you how. For free.
 You want me to do it for you? pay me.
@@ -8,17 +8,19 @@ You want me to do it for you? pay me.
 You want to de-Google your life? I'll point you to the tools.
 You rather i do it? See above.
 
-I repurpose salvage into functional shit. Satellite dishes become monitor mounts. Dryer panels become roofing. Rat traps are very useful.
+I repurpose salvage into functional stuff. Satellite dish arm becomes telescoping swiveled monitor mount. Washer/Dryer skins become roofing. Rat traps are very useful.
 
-I run Linux Mint, LibreWolf, and Mullvad. I don't trust Ghoulgle, and neither should you. My phone has zero Google apps on it and I sleep fine.
+I run Linux Mint, LibreWolf, and Mullvad. I don't trust Ghoulgle, as people should'nt. My phone has zero Google apps on it, not rooted, easy breezy. NO TELEMETRY, NO GEO LOCATION, NO PHONE HOME!
 
 ## What's here
 
 - 📱 Android debloat guides (ADB, no root needed)
 - 🔒 Linux privacy setups (Mullvad, LibreWolf, SearXNG)
 - 🔨 Salvage repurposing & DIY repair
-- 🚫 Planned obsolescence teardowns
+- 🚫 Planned obsolescence teardowns and examples of shiddy companies producing shiddy
+- products.
 - 🧠 Pre-internet problem solving for a post-truth world
+- truth according to people. Not the news, not social media, and NOT politicians.
 
 ## The deal
 
